@@ -1,10 +1,11 @@
-# KROWN RECORDS®
+# NOKROWN'S UNDERGROUND
 
-An independent music and vinyl store built as a full-stack Capstone 3 e-commerce project. KROWN combines an editorial, underground-record-label visual identity with a complete persistent shopping experience.
+An experimental underground music network built as a full-stack Capstone 3 e-commerce project. NOKROWN combines hacker interfaces, Japanese street culture, Y2K graphics, chrome/glitch typography, and a complete persistent shopping experience.
 
 ## Features
 
-- Editorial homepage with featured releases, new arrivals, categories, and motion design
+- Immersive homepage with an interactive network canvas, chrome/glitch typography, album collage, and hidden interactions
+- Explore route, featured transmissions, new arrivals, categories, and reduced-motion fallbacks
 - Live product catalog with cover art, stock, prices, and product details
 - Artist, album, description, and genre search
 - Category and genre filters plus price, name, featured, and newest sorting
@@ -30,10 +31,10 @@ An independent music and vinyl store built as a full-stack Capstone 3 e-commerce
 ```text
 capstone-api-starter/                         Spring Boot API (this directory)
 capstone-web-applications/
-  capstone-client-recordshop/                 KROWN frontend
+  capstone-client-recordshop/                 NOKROWN frontend
 ```
 
-The frontend is a hash-routed single-page application. API calls are centralized in `js/api.js`; catalog, account, cart, profile, and checkout rendering lives in `js/application.js`. The backend remains the source of truth for products, carts, profiles, and orders.
+The frontend is a hash-routed single-page application. API calls are centralized in `js/api.js`; catalog, account, cart, profile, and checkout rendering lives in `js/application.js`. Experimental canvas and pointer interactions are isolated in `js/underground.js`. The backend remains the source of truth for products, carts, profiles, and orders.
 
 ## Database setup
 
@@ -125,7 +126,7 @@ npm run check
 
 Final demonstration path:
 
-1. Open the homepage and browse featured releases/new arrivals.
+1. Open the homepage, interact with the network, and browse featured releases/new arrivals.
 2. Search for an artist and filter by format or genre.
 3. Open a product and add it to the cart.
 4. Register or sign in when prompted.
@@ -136,7 +137,7 @@ Final demonstration path:
 
 ## Screenshots
 
-![KROWN RECORDS homepage](docs/screenshots/homepage.png)
+![NOKROWN'S UNDERGROUND homepage](docs/screenshots/homepage.png)
 
 ![Product details](docs/screenshots/product-details.png)
 
