@@ -787,6 +787,30 @@ paths:
         '404':
           description: Product not in cart
 
+    delete:
+      tags: [Shopping Cart]
+      summary: Remove one product from the cart
+      description: Removes a single product from the authenticated user's cart without affecting other items.
+      operationId: removeCartItem
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: productId
+          in: path
+          required: true
+          description: ID of the product to remove
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Product removed; returns the updated cart
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ShoppingCart'
+        '401':
+          description: Unauthorized - must be logged in
+
   # ========== PROFILE ==========
 
   /profile:

@@ -60,6 +60,16 @@ public class ShoppingCartController
         return shoppingCartService.updateProduct(user.getId(), productId, item);
     }
 
+    @DeleteMapping("products/{productId}")
+    public ShoppingCart removeProduct(
+            Principal principal,
+            @PathVariable int productId)
+    {
+        User user = userService.getByUserName(principal.getName());
+
+        return shoppingCartService.removeProduct(user.getId(), productId);
+    }
+
     @DeleteMapping
     public ShoppingCart clearCart(Principal principal)
     {

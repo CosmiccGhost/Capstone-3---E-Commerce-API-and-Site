@@ -100,6 +100,15 @@ public class ShoppingCartService
         return getByUserId(userId);
     }
 
+    // Remove one product from the user's cart
+    @Transactional
+    public ShoppingCart removeProduct(int userId, int productId)
+    {
+        shoppingCartRepository.deleteByUserIdAndProductId(userId, productId);
+
+        return getByUserId(userId);
+    }
+
     // Clear the user's cart
     @Transactional
     public ShoppingCart clearCart(int userId)
